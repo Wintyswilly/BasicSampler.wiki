@@ -1,6 +1,6 @@
 # Welcome to the BasicSampler wiki!
 
-in order to get this to work. You will need to do the bellow link
+in order to get this to work. You will need to do the bellow link. You will need to make sure you have .NET 4.7 or higher. If you don't know what that is. Just install it and if it doesn't work contact me.
 
 [Download RadioSampler](https://github.com/Wintyswilly/BasicSampler/releases/download/BasicSampler/RadioInstaller.zip)
 
